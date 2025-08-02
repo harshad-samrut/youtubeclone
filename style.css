@@ -1,0 +1,348 @@
+*{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box; 
+}
+body,html{
+    height: 100%;
+    overflow: hidden;
+    background-color: rgb(28, 26, 26);
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px;
+    padding: 5px;
+    height: 56px;
+    font-size: 20px;
+}
+.hlside{
+    display: flex;
+    width: 160px;
+    justify-content: space-between;
+}
+.hlside i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+.hlside i:hover{
+    cursor: pointer;
+    background-color: rgb(50, 47, 47);
+}
+.hlside img{
+    height: 20px;
+    border-radius: 5px;
+}
+.logo{
+    font-weight: bold;
+}
+sup{
+    color: rgba(105, 105, 105, 0.901);
+}
+.hmside{
+    display: flex;
+    gap: 20px;
+}
+.hmside input{
+    width: 600px;
+    height: 40px;
+    background-color: inherit;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    padding: 10px;
+    border: 1px solid rgb(83, 82, 82);
+}
+.input{
+    display: flex;
+    align-items: center;
+}
+.input input[type="text"]{
+    color: white;
+}
+.input i{
+    background-color: rgb(50, 47, 47);
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    height: 40px;
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(83, 82, 82);
+}
+.input i:hover{
+    cursor: pointer;
+}
+#mic{
+    background-color: rgb(50, 47, 47);
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#mic:hover{
+    background-color: rgb(50, 47, 47);
+    cursor: pointer;
+}
+.hrside{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.hrside .create{
+    background-color: rgb(50, 47, 47);
+    border-radius: 20px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.create:hover{
+    background-color: rgb(72, 68, 68);
+    cursor: pointer;
+}
+#bell{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+#bell:hover{
+    background-color: rgb(50, 47, 47);
+    cursor: pointer;
+}
+#bell sup{
+    background-color: red;
+    color: whitesmoke;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    border-radius: 50%;
+    font-size: 10px;
+    width: 15px;
+    height: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hrside img{
+    height: 32px;
+    width: 32px;
+    border-radius: 50%;
+}
+.hrside img:hover{
+    cursor: pointer;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    height: calc(100vh - 56px);
+}
+.leftSideBar{
+    display: flex;
+    flex-direction: column;
+    width: 230px;
+    margin-left: 20px;
+    position: relative;
+    bottom: 25px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    height: calc(100vh - 56px);
+}
+.leftSideBar::-webkit-scrollbar {
+    width: 6px;
+}
+.leftSideBar::-webkit-scrollbar-track {
+    background: transparent;
+}
+.leftSideBar::-webkit-scrollbar-thumb {
+    background-color: grey;
+    border-radius: 10px;
+}
+.section{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    padding: 10px;
+}
+.section div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    height: 50px;
+    padding-left: 10px;
+}
+.section3{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.section3 div img,
+.section5 div img {
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+}
+.section5 div img {
+    height: 30px;
+    width: 30px;
+}
+.section6 div small{
+    font-size: 38px;
+}
+.section7{
+    color: rgb(113, 113, 113);
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.section div:hover{
+    background-color: rgb(50, 47, 47);
+    cursor: pointer;
+    border-radius: 10px;
+}
+.main{
+    flex: 1;
+    overflow-y: auto;
+    height: calc(100vh - 56px);
+}
+.tags{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    height: 60px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    padding: 10px;
+}
+.tags small{
+    white-space: nowrap;
+    background-color: rgb(50, 47, 47);
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+}
+.tags small:hover{
+    cursor: pointer;
+}
+.ytvideos{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    padding: 10px;
+    overflow-y: auto;
+    height: 100%;
+}
+.ytvideos::-webkit-scrollbar {
+    width: 6px;
+}
+.ytvideos::-webkit-scrollbar-track {
+    background: transparent;
+}
+.ytvideos::-webkit-scrollbar-thumb {
+    background-color: grey;
+    border-radius: 10px;
+}
+.ytvideos iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 20px;
+}
+.v {
+    border-radius: 20px;
+}
+.sv{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    overflow-x: scroll;
+    scrollbar-width: none;
+    overflow-y: hidden;
+    gap: 30px;
+}
+.sv img{
+    border-radius: 20px;
+}
+
+/* --- Responsive Enhancements --- */
+
+/* Small Screens (Mobile) */
+@media (max-width: 768px) {
+    .leftSideBar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .ytvideos {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .sv {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .input input {
+        display: none;
+    }
+
+    .input i {
+        width: 40px;
+        border-radius: 50%;
+    }
+
+    #mic {
+        right: 0;
+    }
+}
+
+/* Medium Screens (Tablet) */
+@media (max-width: 1024px) {
+    .ytvideos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sv {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .input input {
+        width: 300px;
+    }
+}
+
+/* Narrower header input fields */
+@media (max-width: 1107px){
+    .input input {
+        width: 400px;
+    }
+}
+@media (max-width: 903px){
+    .input input {
+        width: 200px;
+    }
+}
+
+/* Hide scrollbar on mobile */
+::-webkit-scrollbar {
+    display: none;
+}
